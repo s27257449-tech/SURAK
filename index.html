@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub-Style Landing Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f6f8fa;
+        }
+        header {
+            background: #24292e;
+            padding: 15px 30px;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 24px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 16px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            text-align: center;
+        }
+        .hero-title {
+            font-size: 48px;
+            font-weight: bold;
+            color: #24292e;
+        }
+        .hero-text {
+            font-size: 18px;
+            color: #6a737d;
+            margin-top: 10px;
+        }
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 24px;
+            background: #2da44e;
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            border-radius: 6px;
+        }
+        .features {
+            margin-top: 50px;
+            display: flex;
+            justify-content: space-around;
+        }
+        .feature-box {
+            max-width: 260px;
+            background: white;
+            padding: 20px;
+            border-radius: 6px;
+            box-shadow: 0 0 5px rgba(0,0,0,0.1);
+        }
+        .feature-box h3 {
+            color: #24292e;
+        }
+        .feature-box p {
+            color: #6a737d;
+        }
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            color: #6a737d;
+            font-size: 14px;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>GitHub</h1>
+    <nav>
+        <a href="#">Features</a>
+        <a href="#">Business</a>
+        <a href="#">Explore</a>
+        <a href="#">Pricing</a>
+    </nav>
+</header>
+
+<div class="container">
+    <div class="hero-title">Where the world builds software</div>
+    <div class="hero-text">Millions of developers and companies build, ship, and maintain their software on GitHub.</div>
+    <a class="btn" href="#">Start a free plan</a>
+
+    <div class="features">
+        <div class="feature-box">
+            <h3>Code hosting</h3>
+            <p>Host your code with Git and collaborate with others easily.</p>
+        </div>
+        <div class="feature-box">
+            <h3>Issue tracking</h3>
+            <p>Track bugs, plan tasks, and manage projects in one place.</p>
+        </div>
+        <div class="feature-box">
+            <h3>Secure</h3>
+            <p>Advanced security with code scanning and dependency alerts.</p>
+        </div>
+    </div>
+</div>
+
+<footer>
+    &copy; 2026 GitHub Clone Example. All rights reserved.
+</footer>
+
+</body>
+</html>
